@@ -1,0 +1,7 @@
+streamlit
+huggingface_hub (ready to use AI models)
+python-dotenv
+opencv-python
+Pillow(image editing & processing)
+requests
+easyocr( reading text from images)
